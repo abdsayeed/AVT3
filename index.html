@@ -19,26 +19,31 @@
     <a href="./index.html" class="nav-logo">
       <h1 class="yo nav-logo">Aries Ventures</h1>
     </a>
-    <ul class="nav-links">
-      <a href="./index.html">
-        <li class="nav-link ar">home</li>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <i class="ri-menu-line"></i>
+    </button>
+    <div class="nav-menu" id="navMenu">
+      <ul class="nav-links">
+        <a href="./index.html">
+          <li class="nav-link ar">home</li>
+        </a>
+        <a href="#about">
+          <li class="nav-link ar">about</li>
+        </a>
+        <a href="./menu.html">
+          <li class="nav-link ar">menu</li>
+        </a>
+        <a href="#review">
+          <li class="nav-link ar">reviews</li>
+        </a>
+        <a href="#footer">
+          <li class="nav-link ar">contact</li>
+        </a>
+      </ul>
+      <a href="tel:+9779746428695">
+        <button class="nav-cta-btn ab">call now <i class="ri-phone-line phone-icon"></i></button>
       </a>
-      <a href="#about">
-        <li class="nav-link ar">about</li>
-      </a>
-      <a href="./menu.html">
-        <li class="nav-link ar">menu</li>
-      </a>
-      <a href="#review">
-        <li class="nav-link ar">reviews</li>
-      </a>
-      <a href="#footer">
-        <li class="nav-link ar">contact</li>
-      </a>
-    </ul>
-    <a href="tel:+9779746428695">
-      <button class="nav-cta-btn ab">call now <i class="ri-phone-line phone-icon"></i></button>
-    </a>
+    </div>
   </nav>
   <main>
     <section class="hero-sec sec" id="home">
@@ -344,6 +349,7 @@
   </footer>
   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
   <script src="./scripts/script.js"></script>
+  <script src="./scripts/mobile-nav.js"></script>
 </body>
 
 </html>

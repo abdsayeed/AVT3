@@ -12,7 +12,7 @@ html,
 body {
 	height: 100%;
 	width: 100%;
-  font-size: 16px;
+	font-size: 16px;
 	background-color: var(--background);
 }
 
@@ -24,12 +24,12 @@ body {
 	--background: #fafafa;
 	--p-ud: 4vw;
 	--p-side: 10vw;
-  --heading-size: 6rem;
-  --sub-heading-size: 3rem;
-  --headline: 1.2rem;
-  --normal-txt-size: 1rem;
+	--heading-size: 6rem;
+	--sub-heading-size: 3rem;
+	--headline: 1.2rem;
+	--normal-txt-size: 1rem;
 	--half: 0.5rem;
-  --icon: 1.2rem;
+	--icon: 1.2rem;
 	--transition: 0.3s ease;
 }
 
@@ -88,6 +88,19 @@ html::-webkit-scrollbar-thumb {
 .para {
 	margin: 1.2rem 0;
 	font-size: var(--normal-txt-size);
-	line-height: 1.2;
+	line-height: 1.5;
 	color: var(--text);
+}
+
+/* Mobile font size adjustments */
+@media (max-width: 768px) {
+	html {
+		font-size: 15px;
+	}
+}
+
+@media (max-width: 425px) {
+	html {
+		font-size: 14px;
+	}
 }
